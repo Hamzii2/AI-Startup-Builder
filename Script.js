@@ -8,31 +8,33 @@ function generateIdea() {
         return;
     }
 
-    result.innerHTML = `
-        <h2>🚀 Startup Analysis</h2>
-        <br>
+    result.innerHTML = "🤖 AI is analyzing your startup idea...";
 
-        <strong>Business Idea:</strong><br>
+    setTimeout(() => {
+
+        result.innerHTML = `
+        <h2>🚀 Startup Analysis</h2>
+
+        <br>
+        <strong>Idea:</strong><br>
         ${idea}
 
         <br><br>
-
-        <strong>💡 Possible Name:</strong><br>
-        Nova ${idea.split(" ")[0]} Labs
-
-        <br><br>
-
-        <strong>🎯 Target Users:</strong><br>
-        People who need solutions related to this problem.
+        <strong>Company Name:</strong><br>
+        NovaTech Solutions
 
         <br><br>
-
-        <strong>💰 Revenue Model:</strong><br>
-        Subscription plans, premium features, and partnerships.
+        <strong>Problem Solved:</strong><br>
+        This startup helps people solve problems faster using technology.
 
         <br><br>
+        <strong>Business Model:</strong><br>
+        Subscription + premium services.
 
-        <strong>📈 Growth Strategy:</strong><br>
-        Build a community, use social media, and improve with user feedback.
-    `;
+        <br><br>
+        <strong>Future Vision:</strong><br>
+        Scale globally and become a technology company.
+        `;
+
+    }, 2000);
 }
